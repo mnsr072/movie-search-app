@@ -1,2 +1,2 @@
 
-# halloween themeed movie search react web app
+# halloween themed movie search react web app
